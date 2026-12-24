@@ -1,7 +1,13 @@
 [
   {
-    "name": "0402",
-    "imagePath": "https://raw.githubusercontent.com/IbrokhimSidikov/BannerItem/main/main/images/0402.png",
+    "name": "2+1",
+    "imagePath": "https://raw.githubusercontent.com/IbrokhimSidikov/BannerItem/main/main/images/2+1.png",
+    "boxColor": "FFFFFFFF",
+    "productId": "306"
+  },
+  {
+    "name": "2+1oyo",
+    "imagePath": "https://raw.githubusercontent.com/IbrokhimSidikov/BannerItem/main/main/images/2+1oyo.png",
     "boxColor": "FFFFFFFF",
     "productId": "306"
   },
